@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Facebuk</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+      }
+      button {
+        all: unset;
+        box-sizing: border-box;
+      }
+      .canvas {
+        height: 100vh;
+        width: auto;
+        background-color: rgb(249, 249, 249);
+        display: flex;
+      }
+      .fb {
+        color: #1877f2;
+        font-family: "Facebook Sans", Helvetica, Arial, sans-serif;
+        font-size: 70px;
+        font-weight: bold;
+      }
+      .cnct {
+        margin-top: 3px;
+        width: 500px;
+        font-size: 30px;
+        font-family: "Facebook Sans", -apple-system, BlinkMacSystemFont,
+          "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      }
+      .logoanddiscription {
+        margin-left: 230px;
+        margin-top: 190px;
+      }
+      .signup {
+        align-items: center;
+        text-align: center;
+        margin-left: 100px;
+        border: 1px solid rgb(191, 189, 189);
+        box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.1),
+          0 2px 5px rgba(0, 0, 0, 0.15);
+        padding: 20px;
+        background-color: #fff;
+        border-radius: 6px;
+        height: 260px;
+        width: 340px;
+        margin-top: 40px;
+        position: relative;
+        top: 90px;
+        display: flex;
+        flex-direction: column;
+      }
+
+      .create {
+        position: relative;
+        top: 70px;
+        width: 3000px;
+      }
+      .email {
+        border: 1px solid rgb(206, 206, 206);
+        width: 355px;
+        height: 95px;
+        margin-bottom: 3px;
+        border-radius: 6px;
+        padding-left: 5px;
+      }
+      .password {
+        border: 1px solid rgb(206, 206, 206);
+        margin-top: 3px;
+        width: 355px;
+        height: 95px;
+        border-radius: 6px;
+        padding-left: 5px;
+        margin-bottom: 0;
+        padding-bottom: 0px;
+      }
+      input:focus {
+        border: 1px solid #1877f2;
+        box-shadow: 0 0 1px #1877f2;
+        outline: none;
+      }
+      .login {
+        border-radius: 8px;
+        font-weight: bold;
+        font-size: 18px;
+        margin-top: 15px;
+        margin-bottom: 0px;
+        width: 355px;
+        height: 95px;
+        border: none;
+        background-color: #1877f2;
+        color: white;
+        font-family: "Facebook Sans", -apple-system, BlinkMacSystemFont,
+          "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      }
+      .forgotpassword {
+        font-size: 18px;
+        margin-top: 10px;
+        width: 355px;
+        height: 65px;
+        border: none;
+        background-color: white;
+        color: #1877f2;
+        font-family: "Facebook Sans", -apple-system, BlinkMacSystemFont,
+          "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      }
+      .short-line {
+        margin: 0;
+        padding: 0;
+        width: 355px;
+        border: 1px solid #ccc;
+        margin: 10px auto;
+      }
+      .Createnewaccount {
+        border-radius: 6px;
+        font-weight: bold;
+        font-size: 16px;
+        margin-bottom: 0px;
+        padding: 0px;
+        width: 170px;
+        height: 95px;
+        border: none;
+        background-color: rgb(51, 203, 51);
+        color: white;
+        font-family: "Facebook Sans", -apple-system, BlinkMacSystemFont,
+          "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="canvas">
+      <div class="logoanddiscription">
+        <p class="fb">facebuk</p>
+        <p class="cnct">
+          Facebuk helps you connect and share with people in your life.
+        </p>
+      </div>
+      <div class="signup">
+        <input
+          class="email"
+          placeholder="Email Address or Phone Number"
+          type="text"
+        />
+        <input class="password" placeholder="Password" type="password" />
+
+        <button class="login">Log in</button>
+
+        <button class="forgotpassword">Forgotten password?</button>
+
+        <hr class="short-line" />
+        <button class="Createnewaccount">create new account</button>
+
+        <p class="create">
+          <b>Create a Page</b> for a celebrity, brand or business.
+        </p>
+      </div>
+    </div>
+  </body>
+</html>
